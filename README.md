@@ -1,3 +1,5 @@
+`IMPORTANT NOTE`: The joblib file is not saved because of github's file limit. To earn need, you need to run src/notebooks/chicago_map.ipynb
+
 # Chicago Safe Route Recommendation System
 
 ## Safe Route Recommendation (General)
